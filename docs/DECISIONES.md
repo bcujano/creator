@@ -98,3 +98,7 @@ Se revisó crm-321 completo (ventas y voz, operaciones, marketing y su motor de 
 - **Regla de dirección general, aprobada por Byron:** sin anuncios no se instala. VIP Laundry tenía el sistema funcionando, pero sin anuncios no le llegaban pedidos y creía que no servía.
 - **El monto solo vive en el CRM** (`condiciones` → `PAUTA_MINIMA` de `/api/publico/precios`). Creator lo lee con la misma caché de 5 min que los precios. Va en el resumen, en las condiciones comerciales y como cláusula del acuerdo.
 - **Lo aceptado no se mueve (como la 23):** al aceptar una propuesta, el monto vigente queda congelado con su fecha en el evento `pauta_minima` (bitácora inmutable; si falla, la aceptación no se guarda). Una propuesta aceptada usa solo ese monto; si se aceptó antes de la regla (p. ej. Tech Montes, AIU-2026-0130), no lleva la cláusula. Lógica en `pautaQueAplica` (`lib/precios-crm.ts`), con prueba.
+
+## Dominio: creator.byroncujano.company (30 dic 2026)
+
+Pedido de Byron. El dominio anterior (`creator.emprendimientum.com`) sigue conectado y redirige las páginas al nuevo, para no romper los enlaces de formularios y propuestas ya enviados. `/api/*` no redirige: el CRM la llama de servidor a servidor. Quienes usan Creator inician sesión de nuevo (la cookie es por dominio).

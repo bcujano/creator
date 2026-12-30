@@ -24,7 +24,7 @@ printf %s "valor" | vercel env add NOMBRE production --force
 | `ANTHROPIC_API_KEY` | Llave de un workspace. `ANTHROPIC_WORKSPACE_ID` solo si la llave no tiene workspace |
 | `OPENAI_API_KEY` | Respaldo y transcripción |
 | `CRM_WEBHOOK_URL` / `CRM_WEBHOOK_SECRET` | `https://crm.321archlab.com/api/webhook` / igual a `CREATOR_WEBHOOK_SECRET` de crm-321 |
-| `NEXT_PUBLIC_APP_URL` | `https://creator.emprendimientum.com` en producción; `http://localhost:3000` local |
+| `NEXT_PUBLIC_APP_URL` | `https://creator.byroncujano.company` en producción; `http://localhost:3000` local |
 
 Cambiar una `NEXT_PUBLIC_*` exige volver a desplegar (se incrusta en el build).
 

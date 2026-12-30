@@ -4,7 +4,7 @@ _Última actualización: 19 de noviembre de 2026._
 
 ## En una línea
 
-CREATOR está **en producción y en uso** en https://creator.emprendimientum.com. El flujo completo de la primera reunión funciona de punta a punta con Claude Opus 5.
+CREATOR está **en producción y en uso** en https://creator.byroncujano.company. El flujo completo de la primera reunión funciona de punta a punta con Claude Opus 5.
 
 ## Qué hay (todo publicado)
 
@@ -48,7 +48,7 @@ Verificación: `pnpm check` → **74 pruebas** en verde (precios, cifras, pagos,
 
 ## Datos de producción (no secretos)
 
-- App: https://creator.emprendimientum.com (también `creator-three-kappa.vercel.app`)
+- App: https://creator.byroncujano.company (también `creator-three-kappa.vercel.app`)
 - Vercel: equipo `bcujanos-projects`, proyecto `creator`, conectado a GitHub → cada push a `main` despliega.
 - GitHub: `bcujano/creator` (privado). crm-321 en `bcujano/crm-321`.
 - Supabase: proyecto `fpzbzjfmemxkgiapxlnh` (São Paulo), 10 migraciones aplicadas (0001–0010).

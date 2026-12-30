@@ -61,3 +61,5 @@ que entrega creator; ahí paga lo que lanza el creator o agenda una cita conmigo
   Cada aviso queda en `eventos` (`autoservicio_aviso_crm`).
 - En `/p/[token]` de un autodiagnóstico, botón fijo «Siguiente paso» que vuelve a la página personal (`?diagnostico=…`), donde se
   paga el anticipo del paquete o la sesión con Byron.
+
+**30 dic 2026 · Dominio nuevo.** Creator pasa a `https://creator.byroncujano.company`; el anterior redirige (salvo `/api`).
